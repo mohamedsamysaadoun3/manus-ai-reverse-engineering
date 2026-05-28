@@ -1,0 +1,9 @@
+# Firebase API Key (public, restricted via Firebase rules)
+AIzaSyDB-hrawQmi-hyeAcMu8Bbz_X7Cm2RcZQI
+
+# Sentry DSN (public endpoint for error reporting)
+https://0ad3e52dcf45eeaa1246f50a96d6f903@sentry.prod.ops.butterfly-effect.dev/50
+
+# Microsoft Auth Redirect URIs
+msauth://tech.butterfly.app/JmzYOYRSU9Vu4j6v3FKvgDNFvak=
+msauth://tech.butterfly.app/NnfZ9T+Z3zBgJR5mfjVrQcvvd6A=

@@ -1,0 +1,15 @@
+manusapp://
+manusappim://
+manusappim2://
+manusappim3://
+manusappim4://
+manusappim5://
+manusappcollab://
+manusappinvite://
+https://applink.manus.im
+https://manus.go.link
+http://manus.go.link
+https://manus.im/webinstall/manus/
+msauth://tech.butterfly.app/JmzYOYRSU9Vu4j6v3FKvgDNFvak=
+msauth://tech.butterfly.app/NnfZ9T+Z3zBgJR5mfjVrQcvvd6A=
+webauth://

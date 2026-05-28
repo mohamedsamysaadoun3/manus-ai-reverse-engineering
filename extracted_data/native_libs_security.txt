@@ -1,0 +1,15 @@
+Library | Size | Canary | NX | PIE | Stripped
+libapp.so | 25MB | NO | YES | YES | YES
+libflutter.so | 11MB | YES | YES | YES | YES
+libe568.so | 1.3MB | YES | YES | YES | YES
+libsigner.so | 1.1MB | YES | YES | YES | YES
+libpairipcore.so | 580KB | YES | YES | YES | YES
+libfp.so | 55KB | YES | YES | YES | YES
+libsentry.so | 719KB | YES | YES | YES | YES
+libsentry-android.so | 17KB | YES | YES | YES | YES
+libpdfium.so | 4.9MB | YES | YES | YES | YES
+libpdfrx.so | 347KB | YES | YES | YES | YES
+libsqlite3.so | 1.5MB | NO | YES | YES | YES
+libdartjni.so | 121KB | YES | YES | YES | YES
+libdatastore_shared_counter.so | 51KB | NO | YES | YES | YES
+libandroidx.graphics.path.so | 9.9KB | YES | YES | YES | YES

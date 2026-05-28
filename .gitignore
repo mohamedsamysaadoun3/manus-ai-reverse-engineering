@@ -1,0 +1,7 @@
+*.apk
+*.so
+*.dex
+*.jar
+*.class
+__pycache__/
+*.pyc
